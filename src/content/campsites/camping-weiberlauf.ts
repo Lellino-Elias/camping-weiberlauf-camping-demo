@@ -43,7 +43,7 @@ const weiberlauf: CampsiteConfig = {
     },
     {
       title: "Wald und Ruhe",
-      text: "Der Platz liegt eingebettet im Wald direkt am Ufer der Salza: überdachter Aufenthaltsbereich mit Holzbänken und schattige Waldwege beginnen direkt am Stellplatz.",
+      text: "Eingebettet im Wald an der Salza, mit überdachtem Aufenthaltsbereich und schattigen Waldwegen direkt am Stellplatz.",
       image: { src: `${IMG}/platz-wald-ueberdacht.webp`, alt: "Überdachter Holzpavillon mit Bänken entlang des Waldweges am Campingplatz Weiberlauf" },
     },
   ],
