@@ -34,7 +34,7 @@ const weiberlauf: CampsiteConfig = {
     {
       title: "Direkt an der Salza",
       text: "Der Platz liegt unmittelbar am Ufer der Salza — demselben Fluss, auf dem das hauseigene Raftingcenter unterwegs ist.",
-      image: { src: `${IMG}/luftbild-salza.webp`, alt: "Luftaufnahme des Campingplatzes Weiberlauf am Ufer der Salza" },
+      image: { src: `${IMG}/rafting-salza.webp`, alt: "Paddler auf der türkisfarbenen Salza beim Raftingcenter Weiberlauf" },
     },
     {
       title: "Holz-Chalets seit 1986",
@@ -68,7 +68,7 @@ const weiberlauf: CampsiteConfig = {
   saison: { von: "Ende April", bis: "Oktober" },
 
   hero: {
-    aerial: { src: `${IMG}/platz-wald-ueberdacht.webp`, alt: "Überdachter Aufenthaltsbereich mit Holzbänken im Wald am Campingplatz Weiberlauf" },
+    aerial: { src: `${IMG}/luftbild-salza.webp`, alt: "Luftaufnahme des Campingplatzes Weiberlauf am Ufer der türkisfarbenen Salza" },
   },
 
   // Camping-Feature-Grid bewusst leer (keine eigenen Amenity-Fotos in der Quelle) → Sektion blendet sich aus.
